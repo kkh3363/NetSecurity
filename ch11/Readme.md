@@ -13,3 +13,5 @@
   nginx -s reload	changing configuration, starting new worker processes with a new configuration
   nginx -s reopen	re-opening log files
   ```
+  
+<img width="1199" height="178" alt="image" src="https://github.com/user-attachments/assets/556f9508-ad33-4e20-a63f-31479c4de482" />
